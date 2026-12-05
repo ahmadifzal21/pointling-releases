@@ -4,11 +4,9 @@
 out loud, points at the exact button you need, draws on your screen while it explains, and walks you through a task one
 click at a time.
 
-> **Free for personal and non-commercial use only.** Pointling is source-available under the
-> [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). You may use it, share
-> it and change it for yourself, for study, for hobby projects, and at charities, schools and public bodies. You may
-> **not** use it for commercial purposes, sell it, or build a paid product or service on it. For anything commercial,
-> ask the author first ([open an issue](../../issues)). See [License](#license).
+> **Free and open source** under the [MIT License](https://github.com/ahmadifzal21/pointling/blob/main/LICENSE).
+> The source code is at [ahmadifzal21/pointling](https://github.com/ahmadifzal21/pointling). The AI models Pointling
+> downloads keep their own licences; see [License](#license).
 
 > **Unofficial.** Pointling is an independent Windows port of [Clicky](https://github.com/farzaa/clicky), the open-source
 > macOS app created by **Farza**. It is not made by, affiliated with or endorsed by Farza, Humansongs, Inc. or
@@ -111,15 +109,15 @@ corrections), Silero VAD, ONNX Runtime and Velopack. The full list, with each li
 
 ## License
 
-- **Pointling's own code:** [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
-  - personal and non-commercial use only. This is a *source-available* license, not an OSI "open source" license.
-- **Parts derived from Farza's Clicky:** his MIT license notice is kept and applies to those parts.
-- **Third-party models and libraries:** each keeps its own license (listed in `CREDITS.md`). Some optional models have
-  their own non-commercial terms, which Pointling asks you to accept before downloading them.
-- Builds released earlier under the name "Clicky" were published under the MIT license and remain so.
+- **Pointling's code:** [MIT License](https://github.com/ahmadifzal21/pointling/blob/main/LICENSE), which carries
+  Pointling's copyright notice and Farza's, for the parts derived from his Clicky. Version 1.1.0 was released under the
+  PolyForm Noncommercial License 1.0.0; from 1.1.1 Pointling is MIT.
+- **Models and libraries:** each keeps its own licence, listed in `CREDITS.md` (it ships with the app). Most are MIT or
+  Apache-2.0. A few optional ones restrict use: the optional **Woof Juno** voice is non-commercial, and the optional
+  **Gemma** dictation models come with Google's Gemma Terms of Use. Pointling never downloads those unless you choose
+  them.
 
-For commercial use, or if you think something here infringes your rights, please [open an issue](../../issues) and the
-author will respond.
+If you think something here infringes your rights, please [open an issue](../../issues) and the author will respond.
 
 ## Getting help
 
