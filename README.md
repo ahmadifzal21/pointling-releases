@@ -5,8 +5,8 @@ out loud, points at the exact button you need, draws on your screen while it exp
 click at a time.
 
 > **Free and open source** under the [MIT License](https://github.com/ahmadifzal21/pointling/blob/main/LICENSE).
-> The source code is at [ahmadifzal21/pointling](https://github.com/ahmadifzal21/pointling). The AI models Pointling
-> downloads keep their own licences; see [License](#license).
+> The source code is at [ahmadifzal21/pointling](https://github.com/ahmadifzal21/pointling); the code for each version is
+> linked from its release. The AI models Pointling downloads keep their own licences; see [License](#license).
 
 > **Unofficial.** Pointling is an independent Windows port of [Clicky](https://github.com/farzaa/clicky), the open-source
 > macOS app created by **Farza**. It is not made by, affiliated with or endorsed by Farza, Humansongs, Inc. or
@@ -16,11 +16,11 @@ click at a time.
 
 ## Download
 
-1. Download **`PointlingApp-win-Setup.exe`** from the [latest release](../../releases/latest).
-2. Run it. It installs for your Windows account only; no administrator prompt.
+1. Download **[PointlingApp-win-Setup.exe](https://github.com/ahmadifzal21/pointling-releases/releases/latest/download/PointlingApp-win-Setup.exe)**, the latest version (every [release](../../releases) says what's new).
+2. Run it. It installs for your Windows account only: no admin rights needed, and nothing else to install (.NET and
+   Microsoft's C++ runtime come inside).
    - Windows may show **"Windows protected your PC"**, because the installer isn't code-signed yet. Click
      **More info → Run anyway**.
-   - If your PC doesn't have the .NET 10 Desktop Runtime, the installer adds it (that step may ask for permission).
 3. Pointling appears in the system tray (click the **^** arrow by the clock if you don't see it), and a short tour shows
    you around and helps you choose your AI.
 
@@ -83,7 +83,9 @@ You can also pick a backup AI that answers if the main one is unavailable.
   corrections, and meeting audio.
 - **Sent to the AI you chose:** your question, the screenshots, and the context line (app, window title, page text when a
   browser is in front, your memory file). That provider's own privacy terms apply.
-- Pointling's cursor, drawings and panel are hidden from screenshots and screen sharing. Password boxes are never read.
+- Pointling's cursor, drawings and panel are hidden from screenshots and screen sharing, except during the very first
+  setup tour, so someone helping you over a call can follow it; the meeting notes window is always hidden. Password
+  boxes are never read.
 - It can't run programs or open files on its own; links and background jobs wait for your click.
 - Logs (timings and status) stay on your PC for 7 days. What you said is logged only if you turn that on.
 
@@ -94,6 +96,11 @@ You can also pick a backup AI that answers if the main one is unavailable.
   your user folder (`%APPDATA%\Clicky` and `%LOCALAPPDATA%\Clicky`; the folder names come from the project's origins);
   delete those folders too if you want everything gone.
 
+## Source code
+
+Pointling's code is at [ahmadifzal21/pointling](https://github.com/ahmadifzal21/pointling). The "Source code" files
+GitHub adds to each release here are only this download page, not Pointling.
+
 ## Who made it
 
 Pointling is made by **[ahmadifzal21](https://github.com/ahmadifzal21)** as a personal project: a Windows port and
@@ -103,8 +110,7 @@ The original idea and the macOS app are by **Farza** ([@farzaa](https://github.c
 [Clicky](https://github.com/farzaa/clicky) under the MIT license. Thank you, Farza.
 
 Pointling also stands on open models and libraries, including [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
-(voices), [Whisper](https://github.com/openai/whisper) and NVIDIA Parakeet (speech recognition), Qwen and Gemma (dictation
-corrections), Silero VAD, ONNX Runtime and Velopack. The full list, with each license, ships with the app as
+(voices), [Whisper](https://github.com/openai/whisper) and NVIDIA Nemotron (speech recognition), Qwen (dictation corrections), Silero VAD, ONNX Runtime and Velopack. The full list, with each license, ships with the app as
 `CREDITS.md`.
 
 ## License
@@ -113,9 +119,8 @@ corrections), Silero VAD, ONNX Runtime and Velopack. The full list, with each li
   Pointling's copyright notice and Farza's, for the parts derived from his Clicky. Version 1.1.0 was released under the
   PolyForm Noncommercial License 1.0.0; from 1.1.1 Pointling is MIT.
 - **Models and libraries:** each keeps its own licence, listed in `CREDITS.md` (it ships with the app). Most are MIT or
-  Apache-2.0. A few optional ones restrict use: the optional **Woof Juno** voice is non-commercial, and the optional
-  **Gemma** dictation models come with Google's Gemma Terms of Use. Pointling never downloads those unless you choose
-  them.
+  Apache-2.0. One optional one restricts use: the **Woof Juno** voice is non-commercial. Pointling never downloads it unless you
+  choose it.
 
 If you think something here infringes your rights, please [open an issue](../../issues) and the author will respond.
 
