@@ -8,9 +8,8 @@ click at a time.
 > The source code is at [ahmadifzal21/pointling](https://github.com/ahmadifzal21/pointling); the code for each version is
 > linked from its release. The AI models Pointling downloads keep their own licences; see [License](#license).
 
-> **Unofficial.** Pointling is an independent Windows port of [Clicky](https://github.com/farzaa/clicky), the open-source
-> macOS app created by **Farza**. It is not made by, affiliated with or endorsed by Farza, Humansongs, Inc. or
-> [HeyClicky](https://www.heyclicky.com/), their official app. If you want the official product, go there.
+> **Independent.** Pointling is not made by, affiliated with or endorsed by Humansongs, Inc. or
+> [HeyClicky](https://www.heyclicky.com/). Where it came from is under [Who made it](#who-made-it).
 
 ---
 
@@ -116,7 +115,7 @@ Pointling also stands on open models and libraries, including [Kokoro](https://h
 ## License
 
 - **Pointling's code:** [MIT License](https://github.com/ahmadifzal21/pointling/blob/main/LICENSE), which carries
-  Pointling's copyright notice and Farza's, for the parts derived from his Clicky. Version 1.1.0 was released under the
+  Pointling's copyright notice and a second one for the parts derived from the app it started from. Version 1.1.0 was released under the
   PolyForm Noncommercial License 1.0.0; from 1.1.1 Pointling is MIT.
 - **Models and libraries:** each keeps its own licence, listed in `CREDITS.md` (it ships with the app). Most are MIT or
   Apache-2.0. One optional one restricts use: the **Woof Juno** voice is non-commercial. Pointling never downloads it unless you
